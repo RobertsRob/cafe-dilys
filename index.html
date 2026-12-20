@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dilys, a café in Llanidloes</title>
+<meta name="description" content="A café behind a red shopfront in Llanidloes, mid Wales. Welsh rarebit, twelve teas, cake baked here, and a back room full of armchairs.">
+<meta name="theme-color" content="#2b1a13">
+<meta property="og:title" content="Dilys, a café in Llanidloes">
+<meta property="og:description" content="Welsh rarebit, twelve teas, cake baked here, and a back room full of armchairs.">
+<meta property="og:image" content="https://robertsrob.github.io/cafe-dilys/img/armchairs-1200.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23a22d2b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+
+<header class="top">
+  <nav aria-label="Main">
+    <a href="#tea">Tea</a>
+    <a href="#menu">Menu</a>
+    <a href="#back-room">The back room</a>
+    <a href="#find-us">Find us</a>
+  </nav>
+  <p class="now" id="now">Open Wednesday to Sunday, 10 to 5</p>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="name">
+  <picture>
+    <source media="(max-width: 700px)" srcset="img/armchairs-tall-800.webp 800w, img/armchairs-tall-1200.webp 1200w" sizes="100vw">
+    <img src="img/armchairs-2200.webp" srcset="img/armchairs-1200.webp 1200w, img/armchairs-2200.webp 2200w" sizes="100vw" width="2200" height="1466" fetchpriority="high" alt="Two old patterned armchairs with cat cushions against a bare brick wall, a guitar hanging above a desk full of pencils">
+  </picture>
+  <div class="sign">
+    <h1 id="name">Dilys</h1>
+    <p>Tea, toast and armchairs, behind a red shopfront in Llanidloes.</p>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="say">
+    <h2>There are two rooms.</h2>
+    <p>The front one is for lunch. It has lace at the windows, a tiled floor and the cake, and by half past twelve it is usually full.</p>
+    <p>The back one is for afterwards. It has the armchairs and the books, and nobody will come and ask if you have finished.</p>
+  </div>
+  <figure>
+    <img src="img/front-room-1300.webp" srcset="img/front-room-700.webp 700w, img/front-room-1300.webp 1300w" sizes="(max-width: 700px) 50vw, 34vw" width="1300" height="1852" loading="lazy" alt="The front room, with pine walls, green cupboards, round tables and a black and white tiled floor">
+    <figcaption>The front room</figcaption>
+  </figure>
+  <figure>
+    <img src="img/library-1300.webp" srcset="img/library-700.webp 700w, img/library-1300.webp 1300w" sizes="(max-width: 700px) 50vw, 34vw" width="1300" height="1852" loading="lazy" alt="The back room, with shelves of books to the ceiling, armchairs and a small green table">
+    <figcaption>The back room</figcaption>
+  </figure>
+</section>
+
+<section class="tea" id="tea" aria-labelledby="tea-h">
+  <div class="wall"><div class="fit">
+    <img src="img/shelf-1900.webp" srcset="img/shelf-1000.webp 1000w, img/shelf-1900.webp 1900w" sizes="(max-width: 1000px) 100vw, 66vw" width="1900" height="1216" loading="lazy" alt="Eighteen wooden boxes on the wall. The top six hold teapots and the twelve below hold stacks of tea tins">
+    <div class="lamp" aria-hidden="true"></div>
+    <div class="boxes" aria-hidden="true"></div>
+  </div></div>
+  <div class="tins">
+    <h2 id="tea-h">The tea is on the wall.</h2>
+    <p>Twelve teas, one to a box. The upper row of tins has caffeine in it and the lower row does not. A pot is £3.20 and the second lot of hot water is free.</p>
+    <ul id="teas">
+      <li><button type="button" data-note="Assam and Kenyan. Made to go with toast.">House blend</button></li>
+      <li><button type="button" data-note="Strong and malty. Takes plenty of milk.">Assam</button></li>
+      <li><button type="button" data-note="Light and a bit like grapes. Try it without milk first.">Darjeeling</button></li>
+      <li><button type="button" data-note="Bergamot, and not too much of it.">Earl Grey</button></li>
+      <li><button type="button" data-note="Smoked over pine. The whole room will know you ordered it.">Lapsang souchong</button></li>
+      <li><button type="button" data-note="Scented with the flowers. Two minutes in the pot, no longer.">Jasmine green</button></li>
+      <li><button type="button" data-note="The house blend with the caffeine taken out.">Decaf</button></li>
+      <li><button type="button" data-note="Red, a little sweet, and fine with milk.">Rooibos</button></li>
+      <li><button type="button" data-note="Only the leaves. Good after a rarebit.">Peppermint</button></li>
+      <li><button type="button" data-note="Whole flowers. People have fallen asleep in the back room.">Chamomile</button></li>
+      <li><button type="button" data-note="Hot in both senses. The one to have with a cold.">Lemon and ginger</button></li>
+      <li><button type="button" data-note="Tastes green. Better than it sounds.">Nettle</button></li>
+    </ul>
+    <p class="note" id="note" aria-live="polite"><strong>House blend</strong> <span>Assam and Kenyan. Made to go with toast.</span></p>
+  </div>
+</section>
+
+<section class="menu" id="menu" aria-labelledby="menu-h">
+  <figure class="tall">
+    <img src="img/lemon-1300.webp" srcset="img/lemon-700.webp 700w, img/lemon-1300.webp 1300w" sizes="(max-width: 1000px) 100vw, 40vw" width="1300" height="1950" loading="lazy" alt="A lemon ring cake dusted with sugar on an orange glass plate, with a flowered teapot behind">
+  </figure>
+  <div class="card">
+    <h2 id="menu-h">Menu</h2>
+    <div class="lists">
+      <section>
+        <h3>Lunch, from noon until three</h3>
+        <dl>
+          <div><dt>Welsh rarebit</dt><dd>£8.50</dd><dd class="d">Three slices, made with ale and mustard</dd></div>
+          <div><dt>Cawl</dt><dd>£9.50</dd><dd class="d">Lamb, leek and swede, with bread and Caerphilly</dd></div>
+          <div><dt>Leek and potato soup</dt><dd>£6.50</dd><dd class="d">With a buttered roll</dd></div>
+          <div><dt>Jacket potato</dt><dd>£7.00</dd><dd class="d">Cheese, beans, or both</dd></div>
+          <div><dt>Cheese and pickle toastie</dt><dd>£6.50</dd></div>
+        </dl>
+      </section>
+      <section>
+        <h3>Baked here, until it runs out</h3>
+        <dl>
+          <div><dt>Lemon ring cake</dt><dd>£3.80</dd><dd class="d">A proper slice</dd></div>
+          <div><dt>Two fruit scones</dt><dd>£4.50</dd><dd class="d">With butter and strawberry jam</dd></div>
+          <div><dt>Apple slice</dt><dd>£3.60</dd><dd class="d">Warm, if you ask</dd></div>
+          <div><dt>Bara brith</dt><dd>£2.80</dd><dd class="d">Buttered</dd></div>
+          <div><dt>Three Welsh cakes</dt><dd>£2.50</dd><dd class="d">Straight off the griddle</dd></div>
+        </dl>
+      </section>
+      <section class="drinks">
+        <h3>To drink</h3>
+        <dl>
+          <div><dt>Pot of tea</dt><dd>£3.20</dd></div>
+          <div><dt>Filter coffee</dt><dd>£2.80</dd></div>
+          <div><dt>Flat white</dt><dd>£3.40</dd></div>
+          <div><dt>Hot chocolate</dt><dd>£3.60</dd></div>
+          <div><dt>Dandelion and burdock</dt><dd>£2.80</dd></div>
+          <div><dt>Squash</dt><dd>£0.60</dd></div>
+        </dl>
+      </section>
+    </div>
+    <p class="allergy">Tell us about allergies before you order. The kitchen is small and there is flour everywhere.</p>
+  </div>
+</section>
+
+<div class="pair">
+  <img src="img/scones-1800.webp" srcset="img/scones-1000.webp 1000w, img/scones-1800.webp 1800w" sizes="(max-width: 700px) 100vw, 52vw" width="1800" height="1213" loading="lazy" alt="Fruit scones piled on a plate with strawberries, a pot of jam and a blue willow pattern cup">
+  <img src="img/rarebit-1600.webp" srcset="img/rarebit-900.webp 900w, img/rarebit-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 48vw" width="1600" height="1053" loading="lazy" alt="Three slices of rarebit on an oval plate, browned on top and scattered with parsley">
+</div>
+
+<section class="back" id="back-room" aria-labelledby="back-h">
+  <div class="lead">
+    <h2 id="back-h">The back room is for staying in.</h2>
+    <p id="dusk">The lamps go on at sunset.</p>
+  </div>
+  <img class="mugs" src="img/mugs-2200.webp" srcset="img/mugs-1200.webp 1200w, img/mugs-2200.webp 2200w" sizes="100vw" width="2200" height="1467" loading="lazy" alt="A brick wall with a wooden rack of about forty mugs, none matching, and a shelf of teapots beside it">
+  <div class="ways">
+    <div><h3>Pick a mug</h3><p>Any one on the wall. The two with owls on tend to go first.</p></div>
+    <div><h3>Borrow a book</h3><p>If you are halfway through at closing time, take it home and bring it back when you are done.</p></div>
+    <div><h3>Play the guitar</h3><p>It is kept in tune. Quietly, please, if someone is reading.</p></div>
+    <div><h3>Find the chess set</h3><p>It lives under the desk. One of the white bishops is a cork.</p></div>
+  </div>
+</section>
+
+<section class="find" id="find-us" aria-labelledby="find-h">
+  <div class="where">
+    <h2 id="find-h">Look for the red front.</h2>
+    <div>
+      <h3>3 Saddlers Row, Llanidloes</h3>
+      <p>Two minutes on foot from the Old Market Hall. In dry weather there are two tables outside.</p>
+      <p><a href="tel:+441632960417">01632 960 417</a><br><a href="mailto:hello@dilys.example">hello@dilys.example</a></p>
+    </div>
+    <div>
+      <h3>Open</h3>
+      <table>
+        <tbody>
+          <tr><th scope="row">Monday, Tuesday</th><td>Closed</td></tr>
+          <tr><th scope="row">Wednesday, Thursday</th><td>10 to 5</td></tr>
+          <tr><th scope="row">Friday</th><td>10 to 9</td></tr>
+          <tr><th scope="row">Saturday, Sunday</th><td>10 to 5</td></tr>
+        </tbody>
+      </table>
+      <p>Closed from 24 to 29 December and on New Year’s Day.</p>
+    </div>
+    <div>
+      <h3>Before you come</h3>
+      <p>Ring us for lunch if there are six or more of you. The armchairs cannot be booked.</p>
+      <p>There is one step at the door and we have a ramp for it. Dogs are welcome in both rooms.</p>
+    </div>
+  </div>
+  <img src="img/shopfront-2200.webp" srcset="img/shopfront-1200.webp 1200w, img/shopfront-2200.webp 2200w" sizes="100vw" width="2200" height="1466" loading="lazy" alt="The red shopfront, with lace half curtains in the windows and two small tables outside, each with a teapot and a book">
+</section>
+</main>
+
+<footer>
+  <p>Dilys is an invented café, made as a design sample. Nothing here can be booked or bought.</p>
+  <p>Photographs by Emre Can Acer, İdil Ceren Çelikler, Arjan Carja and Nikhil Bali, from Pexels.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
