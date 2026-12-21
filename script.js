@@ -25,7 +25,7 @@
 (function () {
   var hours = { Wed: 17, Thu: 17, Fri: 21, Sat: 17, Sun: 17 }, opens = 10;
   var days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-  var full = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var full = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
   var now = new Date();
   function parts(d) {
     var o = {};
@@ -34,7 +34,7 @@
     return { wd: o.weekday.slice(0, 3), d: +o.day, m: +o.month, y: +o.year, t: +o.hour + o.minute / 60, min: o.minute };
   }
   function shut(p) { return !hours[p.wd] || (p.m === 12 && p.d >= 24 && p.d <= 29) || (p.m === 1 && p.d === 1); }
-  function clock(h) { return h > 12 ? h - 12 : h; }
+  function clock(h) { return h + ' Uhr'; }
   function sunset(p) {
     var r = Math.PI / 180, lat = 52.45, lon = -3.54;
     var n = Math.floor((Date.UTC(p.y, p.m - 1, p.d) - Date.UTC(2000, 0, 1)) / 864e5);
@@ -47,15 +47,15 @@
     return new Date((transit + H / 360 - 2440587.5) * 864e5);
   }
   try {
-    var p = parts(now), set = sunset(p), s = parts(set), at = clock(Math.floor(s.t)) + '.' + s.min, dark = now >= set;
+    var p = parts(now), set = sunset(p), s = parts(set), at = Math.floor(s.t) + '.' + s.min + ' Uhr', dark = now >= set;
     var open = !shut(p) && p.t >= opens && p.t < hours[p.wd], line;
-    if (open) line = 'Open until ' + clock(hours[p.wd]) + (dark ? ', and the lamps are on' : '');
-    else if (!shut(p) && p.t < opens) line = 'Opens at 10 today';
+    if (open) line = 'Geöffnet bis ' + clock(hours[p.wd]) + (dark ? ', die Lampen sind an' : '');
+    else if (!shut(p) && p.t < opens) line = 'Öffnet heute um 10 Uhr';
     else {
       for (var i = 1; i < 14; i++) { var q = parts(new Date(now.getTime() + i * 864e5)); if (!shut(q)) break; }
-      line = 'Closed, opens ' + (i === 1 ? 'tomorrow' : i < 7 ? full[days.indexOf(q.wd)] : full[days.indexOf(q.wd)] + ' ' + q.d + ' ' + ['January', 'December'][q.m === 12 ? 1 : 0]) + ' at 10';
+      line = 'Geschlossen, öffnet ' + (i === 1 ? 'morgen' : i < 7 ? 'am ' + full[days.indexOf(q.wd)] : 'am ' + full[days.indexOf(q.wd)] + ', ' + q.d + '. ' + ['Januar', 'Dezember'][q.m === 12 ? 1 : 0] + ',') + ' um 10 Uhr';
     }
     document.getElementById('now').textContent = line;
-    document.getElementById('dusk').textContent = (s.t < 17 ? 'The lamps go on at sunset, which today is ' + at : 'In winter the lamps go on at sunset') + '. On Fridays we stay open until nine and the room is at its best.';
+    document.getElementById('dusk').textContent = (s.t < 17 ? 'Bei Sonnenuntergang gehen die Lampen an, heute um ' + at : 'Im Winter gehen die Lampen bei Sonnenuntergang an') + '. Freitags haben wir bis 21 Uhr geöffnet, dann ist der Raum am schönsten.';
   } catch (e) {}
 })();
